@@ -1,0 +1,1 @@
+Coloque aqui sua fonte TTF e habilite a seção fonts no pubspec.yaml. Nenhuma fonte externa é necessária para executar o template.

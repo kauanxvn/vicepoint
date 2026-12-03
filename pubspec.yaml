@@ -1,0 +1,27 @@
+name: vicepoint
+description: Seu arquivo pessoal de videogames com identidade neon-tropical Vice City.
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  fl_chart: ^0.66.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+  # Para usar fontes customizadas (Manrope, Oswald), adicione os arquivos .ttf em assets/fonts/
+  # e descomente a seção abaixo:
+  # fonts:
+  #   - family: Manrope
+  #     fonts:
+  #       - asset: assets/fonts/Manrope-Regular.ttf
+  #       - asset: assets/fonts/Manrope-Bold.ttf
+  #         weight: 700
+  #   - family: Oswald
+  #     fonts:
+  #       - asset: assets/fonts/Oswald-Regular.ttf
+  #       - asset: assets/fonts/Oswald-Bold.ttf
+  #         weight: 700
